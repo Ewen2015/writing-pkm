@@ -1,0 +1,35 @@
+{
+  "name": "writing-pkm",
+  "version": "0.1.0",
+  "description": "A Codex plugin that packages writing skills. Each skill is an executable version of one way of writing: a set of judgments, a workflow, a deliverable template, and a ship checklist. Starts with material-history-essay, a founder-style tech essay in the Ivan Zhao register.",
+  "author": {
+    "name": "Ewen"
+  },
+  "license": "MIT",
+  "keywords": [
+    "writing",
+    "essay",
+    "tech-essay",
+    "material-history",
+    "pkm"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Writing PKM",
+    "shortDescription": "One way of writing per skill",
+    "longDescription": "A collection of writing skills. Each directory under skills/ is a self-contained method: when to use it, the laws it will not bend, the workflow that keeps the argument honest, the template the deliverable takes, and the taste test that decides whether it ships.\n\nmaterial-history-essay writes a founder-style tech essay in the register of Ivan Zhao's Steam, Steel, and Infinite Minds: one historical material carried across three scales, archival images treated as evidence plates, philosophy and sociology as invisible scaffolding, a fact ledger built before drafting, and an ending that returns to the opening image and stops on a concrete line. Output is a Markdown essay plus a plate plan and a source ledger.",
+    "developerName": "Ewen",
+    "category": "Productivity",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "用一个历史材料写一篇技术长文",
+      "帮我把这个观点写成 Ivan Zhao 那种风格的 essay",
+      "这篇稿子的配图该找什么、图注怎么写"
+    ],
+    "brandColor": "#1A1A1A",
+    "screenshots": []
+  }
+}

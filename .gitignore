@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.DS_Store
+
+# 本地渲染 essay 时的中间产物（预览图、校验器）
+.codex-build/
+
+# 第三方 skill 的本地安装，与本仓的 plugin 无关
+.agents/skills/
+skills-lock.json
