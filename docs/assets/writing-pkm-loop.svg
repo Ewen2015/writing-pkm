@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620" width="1200" height="620" role="img" aria-labelledby="fig-title fig-desc">
+  <title id="fig-title">写作、思考、反馈的循环</title>
+  <desc id="fig-desc">三个环节沿同一个圆环顺时针相接：思考，被追问、被反驳、被补全；写作，为结论给理由、为理由给证据；分享，接受事实、逻辑与立场的检验。循环的中心是沉淀下来的方法，而不是文章。</desc>
+
+  <rect width="1200" height="620" fill="#FAF9F6"/>
+
+  <g font-family="Charter, 'Iowan Old Style', Georgia, 'Songti SC', 'Noto Serif CJK SC', 'Source Han Serif SC', serif">
+
+    <!-- 圆环 -->
+    <circle cx="600" cy="330" r="200" fill="none" stroke="#DCD6C9" stroke-width="1.5"/>
+
+    <defs>
+      <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+        <path d="M0 0 L10 5 L0 10 Z" fill="#A6432B"/>
+      </marker>
+    </defs>
+
+    <!-- 顺时针的短弧与箭头 -->
+    <g fill="none" stroke="#A6432B" stroke-width="1.6">
+      <path d="M 787.9 261.6 A 200 200 0 0 1 785.4 404.9" marker-end="url(#arrow)"/>
+      <path d="M 700 503.2 A 200 200 0 0 1 446.8 458.6" marker-end="url(#arrow)"/>
+      <path d="M 403 295.3 A 200 200 0 0 1 531.6 142.1" marker-end="url(#arrow)"/>
+    </g>
+
+    <!-- 三个环节 -->
+    <g fill="none" stroke="#1A1A1A" stroke-width="1.4">
+      <circle cx="600" cy="130" r="11"/>
+      <circle cx="773.2" cy="430" r="11"/>
+      <circle cx="426.8" cy="430" r="11"/>
+    </g>
+    <g fill="#1A1A1A">
+      <circle cx="600" cy="130" r="3.6"/>
+      <circle cx="773.2" cy="430" r="3.6"/>
+      <circle cx="426.8" cy="430" r="3.6"/>
+    </g>
+
+    <!-- 环节一：思考 -->
+    <text x="600" y="28" text-anchor="middle" font-size="12" letter-spacing="3" fill="#A6432B">01</text>
+    <text x="600" y="64" text-anchor="middle" font-size="27" letter-spacing="2" fill="#1A1A1A">思考</text>
+    <text x="600" y="91" text-anchor="middle" font-size="13.5" fill="#6B6B6B">被追问、被反驳、被补全</text>
+
+    <!-- 环节二：写作 -->
+    <text x="812" y="398" font-size="12" letter-spacing="3" fill="#A6432B">02</text>
+    <text x="812" y="434" font-size="27" letter-spacing="2" fill="#1A1A1A">写作</text>
+    <text x="812" y="460" font-size="13.5" fill="#6B6B6B">为结论给出理由，</text>
+    <text x="812" y="480" font-size="13.5" fill="#6B6B6B">为理由给出证据</text>
+
+    <!-- 环节三：分享 -->
+    <text x="388" y="398" text-anchor="end" font-size="12" letter-spacing="3" fill="#A6432B">03</text>
+    <text x="388" y="434" text-anchor="end" font-size="27" letter-spacing="2" fill="#1A1A1A">分享</text>
+    <text x="388" y="460" text-anchor="end" font-size="13.5" fill="#6B6B6B">接受事实、逻辑</text>
+    <text x="388" y="480" text-anchor="end" font-size="13.5" fill="#6B6B6B">与不同立场的检验</text>
+
+    <!-- 环节之间的动作 -->
+    <text x="799" y="216" font-size="12.5" font-style="italic" fill="#6B6B6B">把想法逼成主张</text>
+    <text x="600" y="564" text-anchor="middle" font-size="12.5" font-style="italic" fill="#6B6B6B">公开，接受检验</text>
+    <text x="401" y="216" text-anchor="end" font-size="12.5" font-style="italic" fill="#6B6B6B">反馈成为下一轮输入</text>
+
+    <!-- 圆心 -->
+    <text x="600" y="302" text-anchor="middle" font-size="12.5" letter-spacing="1" fill="#6B6B6B">循环沉淀下来的</text>
+    <text x="600" y="350" text-anchor="middle" font-size="42" letter-spacing="6" fill="#1A1A1A">方法</text>
+    <text x="600" y="378" text-anchor="middle" font-size="12.5" letter-spacing="1" fill="#6B6B6B">而不只是文章</text>
+  </g>
+</svg>
