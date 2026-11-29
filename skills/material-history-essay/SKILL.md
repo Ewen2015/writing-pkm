@@ -1,295 +1,300 @@
 ---
 name: "material-history-essay"
-description: "Write a founder-style tech essay in the Ivan Zhao register: one historical material across three scales, archival evidence plates with museum-label captions, materialist philosophy and sociology as scaffolding, and a voice that thinks in public."
+description: "用 Ivan Zhao 的语态写一篇创业者式的技术长文：一个历史材料贯穿三个尺度，档案图片作证据板、配博物馆标签式的图注，以唯物主义哲学与社会学为隐形脚手架，带着一种当众思考而非宣告的声音。当用户想写材料史长文、用历史材料类比当下技术、或需要配图计划与来源账本时使用。"
 ---
 
-# The material-history tech essay
+# 材料史技术长文
 
-Use this skill to write a founder-style tech essay in the register of Ivan Zhao's "Steam, Steel, and Infinite Minds" and "The Next Era of Notion": one historical material carried across three scales, archival images treated as evidence plates, philosophy and sociology used as invisible scaffolding, and a voice that thinks in public rather than announces.
+用这个技能写一篇创业者式的技术长文，语态参照 Ivan Zhao 的《Steam, Steel, and Infinite Minds》和《The Next Era of Notion》：一个历史材料贯穿三个尺度，档案图片当作证据板，哲学与社会学做隐形脚手架，声音是当众思考，而不是宣告。
 
-The output is a Markdown essay plus a plate plan (what each image must show, where to source it, its license, its caption, its alt text). It is not a listicle, a trend report, or a brand manifesto.
+产出是一篇 Markdown 长文，外加一份配图计划（每张图必须展示什么、去哪里找、什么授权、图注、alt 文本）。它不是清单文、趋势报告，也不是品牌宣言。
 
-## What the reader should feel
+## 读者应该感到什么
 
-That a specific person, in a specific decade, looked at a new material and saw a form nobody had built yet — and that we are standing in the same moment, except our material is computation and our forms are still borrowed.
+某个具体的人，在某个具体的年代，看着一种新材料，看见了一个还没人造出来的形状——而我们正站在同一个时刻，只是我们的材料是计算，我们的形状还都是借来的。
 
-The essay earns that feeling through dates, constraints, buildings, statutes, documents, and one honest admission of what the analogy cannot cover. It never earns it through adjectives.
+这种感觉要靠年份、约束、建筑、法令、文件和一次诚实坦承（承认类比覆盖不到什么）挣来，绝不靠形容词。
 
-## Seven laws
+## 七条法则
 
-1. **One material, carried all the way down.** Steel, steam, containerization, refrigeration, the clock, the filing cabinet, the telegraph, double-entry bookkeeping. Choose one and let it organize every section. Retire it before it becomes a gimmick.
-2. **History is the argument, not the decoration.** Every historical claim must be dated, placed, and verifiable. If you cannot name the year, the person, and the source, cut it or research it.
-3. **Three scales, one question.** Individual, organization, economy — or craft, institution, city. Each scale gets its own constraint, release, and cost. The question stays constant: what form does this material make possible that the old material forbade?
-4. **Every case has a constraint and a release.** Name the physical limit (six floors, waterwheel geography, the Red Flag Act), the material that dissolved it, the reorganization that followed, and the second-order effect nobody planned.
-5. **Name the cost.** Scale buys capability and spends legibility. Say who becomes unreadable, which ritual dies, what work turns invisible. An essay without a cost is an advertisement.
-6. **The present is the waterwheel phase.** The first adoption is always a drop-in swap: chatbots bolted onto search boxes, movies filmed like stage plays, phones used like telegrams. The gains arrive only after someone re-architects around the new power source. Say what the re-architecture looks like.
-7. **Return the opening image at the end, wider.** The last paragraph should re-see the first scene at civilizational scale, then stop on a short concrete line. No summary, no call to action, no "the future is ours."
+1. **一个材料，贯穿到底。** 钢、蒸汽、集装箱、冷链、时钟、文件柜、电报、复式记账。选一个，让它组织每一个章节。在它变成花招之前退场。
+2. **历史是论证，不是装饰。** 每个历史论断都必须有年份、有地点、可核实。说不出年份、人物和来源的，删掉或去查。
+3. **三个尺度，一个问题。** 个体、组织、经济——或者手艺、制度、城市。每个尺度有自己的约束、释放和代价。问题始终不变：这个材料允许了旧材料禁止的什么形状？
+4. **每个案例都有约束和释放。** 点名物理极限（六层楼、水车的地理、红旗法案），消解它的材料，随之而来的重组，以及没人计划过的二阶效应。
+5. **点名代价。** 规模买到能力，花掉的是可读性。说清谁变得不可读，哪种仪式死掉，什么工作变得不可见。没有代价的 essay 是广告。
+6. **当下是水车阶段。** 第一次采用总是原样替换：聊天机器人装在搜索框上，电影拍得像舞台剧，电话当电报用。收益要等有人围绕新动力源重新架构之后才到。说清这次重新架构是什么样。
+7. **结尾回到开头的意象，视野更宽。** 最后一段应把第一幕放到文明尺度上重看，然后停在一句短而具体的话上。不总结，不号召，不写"未来属于我们"。
 
-## Pick an architecture
+## 选一种架构
 
-### A. Miracle material (default, 1,800–2,600 words)
+### A. 奇迹材料（Miracle material，默认，1,800–2,600 字）
 
-The Zhao spine. Use when you have a thesis about how a new technology changes the shape of work.
+Zhao 的主脊。当你有一个"新技术如何改变工作的形状"的论点时用它。
 
-| Beat | Job | Words |
+| 节拍 | 任务 | 字数 |
 |---|---|---|
-| 1. Thesis + historical scene | Three sentences of claim, then a named person in a physical place doing a small job. | 120–200 |
-| 2. The rearview mirror | Show the present imitating the past. One cultural example, one product example. | 150–250 |
-| 3. Scale one: the individual | A real practitioner, a specific behavior change, the two things still missing. | 400–550 |
-| 4. Scale two: the organization | The old limit, the material that dissolved it, the re-architecture, your own baby steps. | 500–650 |
-| 5. Scale three: the economy / city | From human-scale to industrial scale; the legibility cost; the new combinations gained. | 400–550 |
-| 6. Where the metaphor breaks | One honest paragraph on what steel/steam cannot tell you about minds. | 100–180 |
-| 7. Return and close | Re-see the opening scene; widen; three-beat closing line. | 80–150 |
+| 1. 论点 + 历史场景 | 三句话给出主张，然后是一个有名有姓的人，在具体地点，做一件小事。 | 120–200 |
+| 2. 后视镜 | 展示当下如何在模仿过去。一个文化例子，一个产品例子。 | 150–250 |
+| 3. 尺度一：个体 | 一个真实的从业者，一处具体的行为变化，两样仍然缺失的东西。 | 400–550 |
+| 4. 尺度二：组织 | 旧极限，消解它的材料，重新架构，你自己的婴儿学步。 | 500–650 |
+| 5. 尺度三：经济 / 城市 | 从人的尺度到工业的尺度；可读性的代价；新获得的组合。 | 400–550 |
+| 6. 类比失效之处 | 一段诚实的文字，说清钢与蒸汽无法告诉你关于心智的什么。 | 100–180 |
+| 7. 回归与收束 | 重看开头的场景；拉宽；三拍收尾。 | 80–150 |
 
-### B. Chapters (1,200–1,800 words)
+### B. 章节（Chapters，1,200–1,800 字）
 
-Use for a company or career essay, where the unit of change is a phase of life rather than a material.
+用于公司或职业生涯的 essay，变化的单位是人生的一个阶段，而不是一种材料。
 
-Open with a cultural figure who reinvented themselves in distinct chapters — Bowie, Miles Davis, Picasso, O'Keeffe, Cézanne, Isamu Noguchi. Name the chapters and the years. Then map your own chapters onto that frame, roughly four years each, and give every chapter the same three-part shape: the struggle, the turn, the evidence. Include one number per chapter, no more. Disclose structural changes (leadership, org design, business model) plainly and thank people by name. Close by returning to the artist at the same age or year you are now, and land on something personal and small — a song, a room, a city.
+用一个在清晰的章节里重塑过自己的文化人物开场——Bowie、Miles Davis、毕加索、O'Keeffe、塞尚、野口勇。点名章节和年份。然后把你自己的章节映射到这个框架上，每章大约四年，每章给同样的三段式形状：挣扎、转折、证据。每章只放一个数字，不多放。结构性变化（领导层、组织设计、商业模式）要直白披露，感谢人要指名道姓。结尾回到那位艺术家在你现在这个年纪或年份的样子，落在一件私人的小事上——一首歌、一个房间、一座城市。
 
-Do not use this frame to imply inevitability. Chapters are chosen, not destined.
+不要用这个框架暗示必然性。章节是选出来的，不是命定的。
 
-### C. Artifact autopsy (1,000–1,600 words)
+### C. 器物解剖（Artifact autopsy，1,000–1,600 字）
 
-Use when you have one object worth staring at: the org chart, the red flag, the waterwheel, the punch card, the filing cabinet, the shipping container, the acoustic coupler, the pull cord.
+当你有一件值得盯着看的物件时用它：组织架构图、红旗、水车、打孔卡、文件柜、集装箱、声耦合器、拉绳。
 
-Describe the object physically first — dimensions, material, who touched it, what it smelled like. Then: what problem it solved, what it made invisible, what replaced it, and what we are unconsciously rebuilding today in software. The essay's argument arrives through the object's biography, not through a thesis paragraph.
+先物理地描述这件东西——尺寸、材料、谁摸过它、它闻起来什么样。然后是：它解决了什么问题，它让什么变得不可见，什么取代了它，以及我们今天正在软件里无意识地重建什么。文章的论证通过物件的传记抵达，而不是通过一个论点段。
 
-## Workflow
+## 工作流
 
-**0. Brief.** If the user has not supplied these, ask for them in one message, not five: the claim in one sentence; the personal stake (why this writer, why now); two or three real company facts or numbers; the historical domain they are curious about; the audience; the target length. If they have no historical domain, propose three candidate materials with a constraint/release pair each and let them choose.
+**0. 简报。** 如果用户没有提供以下信息，用一条消息问齐，不要分五条：一句话的论点；个人利害（为什么是这位作者、为什么是现在）；两三个真实的公司事实或数字；他好奇的历史领域；读者；目标篇幅。如果没有历史领域，提三个候选材料，各配一组"约束/释放"，让他选。
 
-**1. Fact ledger.** Before drafting, build a table: claim | year | place | source URL | verified by. Six to ten entries. Every historical assertion in the essay must map to a row. If a row cannot be filled, the claim does not go in the draft.
+**1. 事实账本。** 动笔之前先建表：论断 | 年份 | 地点 | 来源 URL | 核实人。六到十行。文中每个历史断言都必须对应一行。填不出的行，对应的论断不许进初稿。
 
-**2. Constraint/release map.** For each of the three scales, write four lines: the constraint, the release, the reorganization, the second-order effect. If any line is empty, the section is not ready.
+**2. 约束/释放表。** 三个尺度各写四行：约束、释放、重组、二阶效应。任何一行空着，那一节就没有准备好。
 
-**3. Beat sheet.** Assign word counts from the architecture table. Write the opening and closing at full length before the middle. The ending is a destination, not an afterthought.
+**3. 节拍表。** 按架构表分配字数。开头和结尾先写足长度，再写中间。结尾是目的地，不是补记。
 
-**4. Draft in one pass, in order.** Do not polish sentences while drafting. Get the argument on the page, then do the rhythm pass.
+**4. 一遍成稿，按顺序。** 写的时候不抛光句子。先把论证落到纸上，再做节奏通读。
 
-**5. Plate plan.** Six to nine images. For each: its job in the argument, the exact search terms, the collection, the license, the caption, the alt text. See the pictures section below.
+**5. 配图计划。** 六到九张图。每张写清：它在论证中的职责、精确的搜索词、馆藏、授权、图注、alt 文本。见下文图片一节。
 
-**6. Style pass.** Read aloud. Break any sentence over 35 words. Delete the first sentence of every paragraph that clears its throat. Check numbers, names, dates, and quotations against the ledger.
+**6. 文风通读。** 出声读。超过 35 个词的句子拆开。删掉每段开头清嗓子的第一句。核对数字、人名、日期、引文是否与账本一致。
 
-**7. Red team.** Answer in writing: Where does the analogy lie? Who pays the cost I have not named? What would a skeptic say in one sentence, and where does the essay concede it? Add the concession as a short paragraph, not a disclaimer.
+**7. 红队。** 书面回答：类比在哪里说谎？我没点名的代价是谁在付？怀疑论者会用哪一句话反驳，文中在哪里让步？把让步写成一小段，不是免责声明。
 
-**8. Deliver.** Markdown with front matter, essay, plate table, source ledger.
+**8. 交付。** Markdown：front matter、正文、图板表、来源账本。
 
-## The opening, dissected
+## 拆解开头
 
-A strong opening does five things in under 200 words. Here is the Zhao opening, annotated by move:
+一个好的开头在 200 词以内做五件事。下面是 Zhao 的开头，按动作逐段注解：
 
 > Every era is shaped by its miracle material. Steel forged the Gilded Age. Semiconductors switched on the Digital Age. Now AI has arrived as infinite minds.
 
-**Thesis as law.** Three short declaratives. No hedging, no "as we enter an era." A pattern is asserted, then two historical instances establish it, then the present is slotted in. Note the verbs: *forged*, *switched on*, *arrived*. Materials do things.
+（译文：每个时代都由它的奇迹材料塑造。钢铁锻造了镀金时代。半导体点亮了数字时代。如今，AI 以无限心智的形态到来。）
+
+**论点即定律。** 三个短陈述句。不模糊，不写"随着我们进入一个时代"。先断言一个模式，再用两个历史实例把它立住，然后把当下嵌进去。注意动词：*forged*（锻造）、*switched on*（点亮）、*arrived*（到来）。材料会做事。
 
 > In the 1850s, Andrew Carnegie ran through muddy Pittsburgh streets as a telegraph boy. Six in ten Americans were farmers. Within two generations, Carnegie and his peers forged the modern world.
 
-**Scene, then statistic, then compression.** A named person, a decade, a texture (mud), a job (telegraph boy), then a social fact that makes the scene representative, then a two-generation jump. The statistic does not decorate the scene; it explains why the scene matters.
+（译文：1850 年代，安德鲁·卡内基还是电报童，跑过匹兹堡泥泞的街道。十个美国人里有六个是农民。两代人之内，卡内基和他的同代人锻造出了现代世界。）
+
+**场景，然后统计，然后压缩。** 一个有名有姓的人，一个年代，一种质感（泥泞），一个职业（电报童），然后一个让这个场景具有代表性的社会事实，再一个两代人的跳跃。统计不是给场景做装饰，它解释了场景为什么重要。
 
 > Horses gave way to railroads, candlelight to electricity, iron to steel.
 
-**Tricolon of substitutions.** Three pairs, each old material yielding to new. This is the essay's whole argument in nine words, and it arrives before the reader has decided whether to trust the writer.
+（译文：马让位于铁路，烛光让位于电力，铁让位于钢。）
 
-Then the pivot to self, in the next paragraph: the writer names his own city, company, and industry, admits that most workers have not felt the change, and asks the question the essay will spend 2,000 words answering. The personal stake is stated at the scale it actually occupies — one software company — not inflated.
+**替换的三连句。** 三对，每一对都是旧材料让位于新材料。这是整篇文章的论证，只用了九个词，而且它出现在读者决定是否信任作者之前。
 
-Build your opening with the same order: assertion, instance, statistic, compression, self-implication, question. Do not open with a definition, a dictionary quote, a survey, or "throughout history."
+然后下一段转向自己：作者点名自己的城市、公司和行业，承认大多数工作者还没有感受到变化，并提出文章将用两千词回答的那个问题。个人利害按它实际占据的尺度陈述——一家软件公司——不夸大。
 
-## The argument engine
+用同样的顺序搭建你的开头：断言、实例、统计、压缩、自我卷入、问题。不要用定义、词典引文、调查报告或"纵观历史"开头。
 
-Every historical case in the essay runs the same four-stroke cycle. Fill this table before drafting.
+## 论证引擎
 
-| Stroke | Question | Example from the steel essay |
+文章里每个历史案例都跑同一个四冲程循环。动笔前先填好这张表。
+
+| 冲程 | 问题 | 钢铁长文中的例子 |
 |---|---|---|
-| Constraint | What physical or legal limit stopped the old form? | Buildings could not exceed six or seven floors; iron was strong but brittle and heavy. |
-| Release | Which material property dissolved the limit? | Steel was strong and malleable; frames could be lighter and walls thinner. |
-| Reorganization | What did people rebuild once the limit was gone? | Skyscrapers, elevators, deeper foundations, new city centers. |
-| Second-order effect | What changed that nobody was optimizing for? | Cities became legible at a new scale and illegible at a human one. |
+| 约束 | 什么物理或法律极限挡住了旧形式？ | 建筑不能超过六七层；铁坚固但脆而重。 |
+| 释放 | 材料的哪种属性消解了极限？ | 钢既坚固又可塑；框架可以更轻，墙可以更薄。 |
+| 重组 | 极限消失后，人们重建了什么？ | 摩天楼、电梯、更深的地基、新的城市中心。 |
+| 二阶效应 | 没人专门优化、却改变了什么？ | 城市在新的尺度上变得可读，在人的尺度上变得不可读。 |
 
-The same cycle with steam: waterwheels tied mills to rivers and seasons; the steam engine decoupled power from geography; owners built larger mills near workers and ports; the factory system and the industrial city followed.
+同样的循环套在蒸汽上：水车把磨坊拴在河流和季节上；蒸汽机把动力与地理脱钩；厂主在工人和港口附近建起更大的工厂；工厂制和工业城市随之而来。
 
-When you write the present-day section, run the cycle again: the constraint is context fragmentation and the absence of verification; the release is agents that hold context and can be checked; the reorganization is org design, not tooling; the second-order effect is that meetings and approval layers lose their reason to exist.
+写当下那一节时，再跑一遍这个循环：约束是上下文碎片化和验证的缺席；释放是能持有上下文、可被核查的 agent；重组是组织设计，不是工具；二阶效应是会议和审批层失去了存在的理由。
 
-## Philosophy: concepts as scaffolding, not citations as jewelry
+## 哲学：概念做脚手架，引用不做首饰
 
-The essay's philosophical position is **materialist but not deterministic**. Materials make forms possible; people choose them. Technology is not destiny, and the essay should never imply that it is. The future is contingent on imagination and inertia — those are the two forces the ending should leave the reader holding.
+文章的哲学立场是**唯物主义，但不是决定论**。材料让形式成为可能；选择形式的是人。技术不是命运，文章也绝不应暗示它是。未来取决于想象力与惯性——这是结尾应该留给读者的两股力量。
 
-Use at most **one direct quotation** in the whole essay, at the moment where the concept does real work. Everything else stays in the walls. A thinker named but not used is a name-drop; a concept used without the name is craft.
+全篇最多用**一处直接引用**，放在概念真正起作用的位置。其余全部留在墙里。点了名却没用的思想家是掉书袋；用了概念却不点名的，是手艺。
 
-| Concept | Thinker | What it buys you | Where it belongs |
+| 概念 | 思想家 | 能买到什么 | 放在哪里 |
 |---|---|---|---|
-| The rearview mirror; media as extensions | Marshall McLuhan | New media first imitate the forms they replace | Opening, one quote maximum |
-| Legibility | James C. Scott | Scale makes systems readable and people legible to power | The cost paragraph |
-| Means of production reshape social relations | Karl Marx | The spine of the material argument, usually unquoted | Throughout, invisible |
-| Bureaucracy as rationalization | Max Weber | Hierarchy as a machine for processing communication | Organization section |
-| Division of labor and anomie | Émile Durkheim | Specialization's social price | Economy section |
-| Metropolitan overstimulation | Georg Simmel | Why scale feels like blasé distance | City section |
-| Transaction costs and the limits of the firm | Ronald Coase | Why firms exist, and why they buckle | Organization section |
-| Managerial capitalism and the railroad | Alfred Chandler | The org chart as a railroad invention | Organization section |
-| Prescriptive vs. holistic technology | Ursula Franklin | Tools that command vs. tools that converse | Anywhere; underused |
-| Nonscalability and its residue | Anna Tsing | What scale cannot carry | Cost paragraph |
-| Pace layers | Stewart Brand | Fast and slow institutions; why rhythms break | Ending |
-| Delegation to nonhumans | Bruno Latour | Agents as actants, not instruments | Individual section |
-| Bounded rationality | Herbert Simon | Supervision as a design problem, not a virtue | Individual section |
-| Tools for conviviality | Ivan Illich | The "tools for thought" lineage | Optional, one line |
-| The clock as the key machine | Lewis Mumford | New materials make new rhythms | Ending |
-| Art in the age of mechanical reproduction | Walter Benjamin | Why the images themselves are part of the argument | Plate rationale |
+| 后视镜；媒介作为延伸 | Marshall McLuhan | 新媒介最先模仿它取代的形式 | 开头，最多一处引用 |
+| 可读性（legibility） | James C. Scott | 规模让系统可读，也让人对权力可读 | 代价段 |
+| 生产关系重塑社会关系 | Karl Marx | 材料论证的主脊，通常不引用 | 通篇，隐形 |
+| 官僚制作为理性化 | Max Weber | 层级是一台处理沟通的机器 | 组织一节 |
+| 分工与失范 | Émile Durkheim | 专业化的社会代价 | 经济一节 |
+| 都市过度刺激 | Georg Simmel | 为什么规模感像冷淡的距离 | 城市一节 |
+| 交易成本与企业的边界 | Ronald Coase | 企业为何存在，又为何松动 | 组织一节 |
+| 管理资本主义与铁路 | Alfred Chandler | 组织架构图是铁路的发明 | 组织一节 |
+| 规定性技术 vs. 整体性技术 | Ursula Franklin | 命令人的工具 vs. 与人对话的工具 | 任何地方；被低估 |
+| 不可规模化及其残留 | Anna Tsing | 规模带不走的东西 | 代价段 |
+| 步速层（pace layers） | Stewart Brand | 快制度与慢制度；节奏为何断裂 | 结尾 |
+| 委托给非人 | Bruno Latour | agent 是行动者，不是工具 | 个体一节 |
+| 有限理性 | Herbert Simon | 监督是设计问题，不是美德 | 个体一节 |
+| 欢乐的工具 | Ivan Illich | "思考的工具"这一谱系 | 可选，一行 |
+| 时钟作为关键机器 | Lewis Mumford | 新材料造出新节奏 | 结尾 |
+| 机械复制时代的艺术 | Walter Benjamin | 为什么图片本身就是论证的一部分 | 图板理由 |
 
-Quotation hygiene: verify the exact wording and the source edition before using quote marks. McLuhan's actual line is "We look at the present through a rear-view mirror. We march backwards into the future." Paraphrases do not get quote marks. If you cannot verify it, paraphrase and cite the book, not the sentence.
+引用卫生：使用引号之前，核实确切措辞和来源版本。McLuhan 的原话是 "We look at the present through a rear-view mirror. We march backwards into the future."（我们透过后视镜看当下。我们倒着走进未来。）转述不加引号。核实不了的，就转述并注明书名，而不是注明那句话。
 
-## Sociology: the questions each scale must answer
+## 社会学：每个尺度必须回答的问题
 
-**Individual.** What is the unit of work now — a task, a queue, a review? Who supervises whom, and from where? What tacit knowledge never becomes text? What happens to apprenticeship when the junior work is done by an agent? Who is accountable when the output is wrong? What does the practitioner actually do with their hands and attention?
+**个体。** 现在的工作单位是什么——一个任务、一个队列、一次审阅？谁监督谁，从哪里监督？什么默会知识永远不会变成文字？当初级工作由 agent 完成，学徒制会怎样？产出错了，谁负责？从业者的双手和注意力实际上在做什么？
 
-**Organization.** Where does context die? Which ritual exists only to synchronize people? What is the real coordination cost per additional hundred employees? Who gains status from the old structure and will resist its removal? Which decisions were never decisions but approvals? What does the org chart stop being able to describe?
+**组织。** 上下文死在哪里？哪些仪式只为同步人而存在？每多一百名员工，真实的协调成本是多少？谁从旧结构中获得地位、会抵制它的移除？哪些"决策"从来不是决策，只是审批？组织架构图有什么开始描述不了？
 
-**Economy and city.** Who is legible to the system and who is not? Which work becomes invisible once it is automated? Which places and roles are disintermediated? What new forms of anonymity, freedom, and disorientation appear? What did Florence offer that Tokyo cannot, and what did Tokyo offer that Florence never could?
+**经济与城市。** 谁对系统可读，谁不可读？哪些工作在自动化之后变得不可见？哪些地方和角色被去中介化？出现了什么新的匿名、自由与迷失感？佛罗伦萨给了东京给不了的东西是什么，东京又给了佛罗伦萨永远给不了的东西是什么？
 
-Answer these in prose. Do not turn them into a checklist in the essay.
+用散文回答这些问题。不要在文章里把它们变成清单。
 
-## Art as evidence of era-change
+## 艺术作为时代变化的证据
 
-Every era registers its shift in sensibility before it registers it in productivity data. Use one cultural artifact per essay, accurately dated and titled, and let it carry feeling rather than argument.
+每个时代都先在感受力上记录自己的转变，然后才在生产率数据上记录。每篇文章用一个文化物件，准确标注年代和标题，让它承载感受而非论证。
 
-The moves available: a form that lagged (early films framed like stage plays), a career that reorganized itself in chapters (Bowie's Berlin era), a medium that changed what could be depicted (the close-up, the synthesizer, the word processor). Name the work, the year, the medium. Do not use a cultural reference to imply taste by association; use it because it is evidence of the same material shift the essay is describing.
+可用的动作：一种滞后的形式（早期电影按舞台剧构图）、一段按章节重组自己的职业生涯（Bowie 的柏林时期）、一种改变了可描绘之物的媒介（特写、合成器、文字处理器）。点名作品、年份、媒介。不要用文化引用暗示品味上的关联；用它，是因为它是文章所描述的同一次材料变化的证据。
 
-## Titles and deks
+## 标题与导语
 
-The title is a noun phrase with weight, usually three beats: "Steam, Steel, and Infinite Minds," "The Next Era of Notion," "The Bicycle, the Autobahn, and the Self-Driving Company." Avoid questions, "how to," numbers, and the word "age." The dek is one sentence of twelve to twenty words that states the claim without repeating the title. No subtitle that explains the title.
+标题是有分量的名词短语，通常三拍：《蒸汽、钢铁与无限心智》（Steam, Steel, and Infinite Minds）、《Notion 的下一个时代》（The Next Era of Notion）、《自行车、高速公路与自动驾驶公司》（The Bicycle, the Autobahn, and the Self-Driving Company）。避免问句、"如何"、数字，以及"时代"这个词。导语（dek）是一句话、十二到二十个词，陈述主张而不重复标题。不要用解释标题的副标题。
 
-## Voice
+## 声音
 
-**Rhythm.** Aim for an average sentence of 14–18 words. Follow a long sentence with a short one. Paragraphs of two to five sentences. One-sentence paragraphs are reserved for turns.
+**节奏。** 目标平均句长 14–18 个词（中文约 20–30 字）。长句之后跟一个短句。段落两到五句。单句段落留给转折。
 
-**Diction.** Verbs of making and materials: forge, pour, bolt, frame, wire, pave, load-bearing, brittle, malleable. Concrete nouns over abstractions. "The weekly two-hour alignment meeting becomes a five-minute async review" beats "workflows become more efficient."
+**用词。** 用制造与材料的动词：锻造、浇铸、铆接、架设、布线、铺路；承重、脆、可塑。具体名词压过抽象名词。"每周两小时的对齐会变成五分钟的异步审阅"胜过"工作流变得更高效"。
 
-**Numbers.** Few, exact, sourced. "1,000 employees," "700 agents," "9x," "60x," "six in ten," "forty minutes." Never a percentage without a base. Never "10x" without saying 10x of what.
+**数字。** 少、准、有出处。"一千名员工""七百个 agent""9 倍""60 倍""十人里有六个""四十分钟"。百分比必须带基数。不说清是什么的 10 倍，就不写"10 倍"。
 
-**Candor.** Admit the unglamorous thing early: the product was a wrapper, the move was defensive, the gains are baby steps, the company threw away two products before it worked. Self-deprecation buys the reader's trust for the large claims that follow.
+**坦率。** 早点承认不体面的那件事：产品当初只是个套壳，这一步是防守，收益只是婴儿学步，公司在跑通之前扔掉过两个产品。自嘲换来读者对后面大论断的信任。
 
-**People.** Name real people, say what they do, thank them specifically. "I'm grateful to Fuzzy for his excellent leadership of engineering" is a sociological act as much as a courtesy: it shows how the institution actually works.
+**人。** 写真实的人名，说他做什么，具体地感谢。"感谢 Fuzzy 在工程上的出色领导"既是礼节，也是社会学动作：它显示制度实际如何运转。
 
-**Direct address.** "You" sparingly, at moments of recognition. Rhetorical questions at most three, each answered within a paragraph.
+**直接称呼。** "你"要省着用，只在让人认出的时刻用。反问句最多三处，每处在一段之内作答。
 
-**Banned.** Revolutionary, game-changing, paradigm shift, seamless, supercharge, unlock, leverage (verb), delve, tapestry, landscape (figurative), "in today's fast-paced world," "it's not just X, it's Y," "the future is already here," "let that sink in," "we are doing the same thing to X now" (name the specific borrowed form instead), exclamation marks, emoji, hashtags. No bullet lists in the body; the one exception is an operational changelog in a company essay.
+**禁用。** 革命性（revolutionary）、改变游戏规则（game-changing）、范式转移（paradigm shift）、无缝（seamless）、supercharge、解锁（unlock）、leverage（作动词）、delve、tapestry、landscape（比喻义）、"在当今这个快节奏的世界里"、"这不仅仅是 X，更是 Y"、"未来已经到来"、"让这句话沉淀一下"、"我们现在对 X 做的是同样的事"（改为点名那个被借用的具体形式）、感叹号、emoji、话题标签。正文不许出现项目符号清单；唯一例外是公司长文里的运营 changelog。
 
-**Formatting.** No "Introduction," "Conclusion," or "Key Takeaways" headings. Subheads are plain noun phrases, colon only when comparing ("Individuals: from bicycles to cars"). Bold is reserved for the thesis sentence and the single turn in each section. No call to action, no author bio, no newsletter plug.
+**格式。** 不用"引言""结论""要点速览"这类小标题。小标题是朴素的名词短语，只有对比时才用冒号（"个体：从自行车到汽车"）。加粗只留给论点句和每节唯一的转折。不写行动号召，不写作者简介，不写通讯订阅。
 
-**Good and bad, side by side.**
+**好与坏，并排看。**
 
-Bad: "In today's rapidly evolving landscape, AI is revolutionizing knowledge work."
-Good: "Most knowledge work still runs at human speed: a meeting, a memo, a reply."
+坏："在当今这个快速演进的大环境里，AI 正在革命性地重塑知识工作。"
+好："大多数知识工作仍以人的速度运转：一场会，一份备忘录，一封回复。"
 
-Bad: "It's not just a tool; it's a paradigm shift."
-Good: "It is steel for organizations."
+坏："它不只是一个工具，而是一次范式转移。"
+好："它是给组织用的钢。"
 
-Bad: "Organizations must leverage AI to unlock unprecedented productivity."
-Good: "The two-hour alignment meeting becomes a five-minute async review."
+坏："组织必须借助 AI 释放前所未有的生产力。"
+好："两小时的对齐会变成五分钟的异步审阅。"
 
-Bad: "This technology will democratize access and empower every worker."
-Good: "A team of twelve can now do the work of forty. The forty are the problem."
+坏："这项技术将让访问民主化，赋能每一位工作者。"
+好："十二个人的团队现在能干四十个人的活。那四十个人就是问题所在。"
 
-## Pictures: the plate doctrine
+## 图片：证据板原则
 
-The images are not illustrations of abstractions. They are **evidence plates**: a specific person, building, document, or machine, dated, with a caption that tells the reader what they are looking at and why it matters. The picture often carries the emotional weight the prose refuses to state.
+图片不是抽象概念的插图。它们是**证据板**：一个具体的人、建筑、文件或机器，标注日期，配一句图注，告诉读者他们在看什么、为什么重要。图片常常承载散文拒绝说出的情感重量。
 
-**Rules.**
+**规则。**
 
-- One job per plate: person, constraint, document, release, habitat, cost, present-day stutter, evidence, return.
-- Every plate is historical or documentary. Engraving, albumen print, gelatin silver, architectural photograph, patent drawing, map, document scan, album cover, film still.
-- Date and place it in the caption. If the maker is known, name them.
-- Human scale inside large structures. A figure at the base of a mill; hands on a machine; a face at a desk.
-- Imperfection is credibility: grain, foxing, fold lines, soft registration, handwritten annotations. Do not clean these up.
-- Diptychs for before/after and person/system. Label them "Left:" and "Right:" in one caption.
-- **Never** AI-generated imagery in an archival slot. Never stock photography, 3D renders, glowing neural networks, humanoid robots, blue gradient tech backgrounds, or illustrated people with no faces.
-- Company evidence — charts, product screenshots — should be plain, annotated, and unretouched. A real dashboard with a hand-drawn arrow beats a glossy mockup.
+- 每块图板只有一个职责：人物、约束、文件、释放、栖息地、代价、当下的结巴、证据、回归。
+- 每块图板都是历史的或纪实的。版画、蛋白照片、明胶银盐、建筑摄影、专利图、地图、文件扫描、专辑封面、电影剧照。
+- 在图注里标注日期和地点。作者已知就写出名字。
+- 大结构里要有人类尺度。磨坊底下的一个人影；机器上的一双手；书桌前的一张脸。
+- 不完美是可信度：颗粒、霉斑、折痕、套印不准、手写批注。不要把这些清理掉。
+- 前后对比、人与系统用双联图。在一句图注里标"左：""右："。
+- **绝不**在档案图的位置用 AI 生成的图像。绝不用库存照片、3D 渲染、发光的神经网络、人形机器人、蓝色渐变科技背景、没有面孔的插画人物。
+- 公司证据——图表、产品截图——应该朴素、有标注、不修饰。一张带手画箭头的真实仪表盘胜过一张光鲜的 mockup。
 
-**The plate sequence (six to nine images).**
+**图板序列（六到九张图）。**
 
-1. **Cover.** The strongest single historical photograph. A person small against a structure that dwarfs them.
-2. **The old constraint.** The physical limit made visible — a low building, a river-bound mill, a hand-built wall.
-3. **The document that organized people.** An org chart, a timetable, a ledger, a statute, a map. Paper as technology.
-4. **The release.** The new material or structure at the moment of arrival — steel frame, steam engine, assembly line.
-5. **The new habitat.** What the release made: skyline, mill town, megacity, open-plan office.
-6. **The cost.** The crowd, the slum, the commute, the anonymous street. The price of scale, shown without editorializing.
-7. **The present-day stutter.** Today's technology imitating yesterday's form: a chatbot shaped like a search box, a video call shaped like a meeting room, an agent shaped like a chat window.
-8. **Evidence.** One real chart or number from your own work, plainly rendered.
-9. **Return.** A visual echo of plate 1 or 2, at a different scale.
+1. **封面。** 最强的单张历史照片。一个人很小，衬着让它显得渺小的结构。
+2. **旧约束。** 让物理极限可见——低矮的建筑、被河流拴住的磨坊、手工砌的墙。
+3. **组织人的文件。** 组织架构图、时刻表、账本、法令、地图。纸作为技术。
+4. **释放。** 新材料或新结构抵达的时刻——钢框架、蒸汽机、流水线。
+5. **新栖息地。** 释放所造出的东西：天际线、磨坊镇、巨型城市、开放办公区。
+6. **代价。** 人群、贫民窟、通勤、无名的街道。规模的价格，不带评论地展示。
+7. **当下的结巴。** 今天的技术模仿昨天的形式：长得像搜索框的聊天机器人，长得像会议室的视频通话，长得像聊天窗口的 agent。
+8. **证据。** 一张来自你自己工作的真实图表或数字，朴素地呈现。
+9. **回归。** 对第 1 或第 2 块图板的视觉呼应，换一个尺度。
 
-**Caption grammar.**
+**图注语法。**
 
-Twelve to twenty-eight words. Present tense. Subject, date, place, then at most one interpretive clause. Museum label, not marketing copy.
+十二到二十八个词。现在时。主体、日期、地点，然后最多一个解释性从句。博物馆标签，不是营销文案。
 
-- "Left: teenage Andrew Carnegie and his younger brother. Right: Pittsburgh steel factories during the Gilded Age."
-- "This 1835 engraving by Thomas Allom depicts a textile factory in Lancashire, powered by steam engines."
-- "Organizational chart for the New York and Erie Railroad, 1855. The modern corporation and the org chart evolved with the railroads."
-- "A mill with a water wheel to power its operations. Water was powerful but unreliable and restricted mills to a few locations and seasonality."
-- "David Bowie's Berlin Trilogy: Low (1977), 'Heroes' (1977), Lodger (1979). One of his creative peaks."
+- "左：少年安德鲁·卡内基和他的弟弟。右：镀金时代的匹兹堡钢铁厂。"
+- "这幅 1835 年 Thomas Allom 的版画描绘了兰开夏郡一家由蒸汽机驱动的纺织厂。"
+- "纽约与伊利铁路的组织架构图，1855 年。现代公司与组织架构图都随铁路而演化。"
+- "一座以水车驱动的磨坊。水力强大但不可靠，把磨坊限制在少数地点，还要看季节。"
+- "David Bowie 的柏林三部曲：《Low》（1977）、《"Heroes"》（1977）、《Lodger》（1979）。他创作的高峰之一。"
 
-No "Image courtesy of," no photographer credits in the caption unless the photographer is the point, no exclamation marks. Alt text is separate, descriptive, and literal.
+不写"图片由……提供"，图注里不写摄影师署名（除非摄影师本身就是重点），不用感叹号。alt 文本单独写，描述性、字面化。
 
-**Sourcing.** Search these first, in this order: Library of Congress (loc.gov/pictures), Wikimedia Commons, NYPL Digital Collections, Internet Archive, David Rumsey Map Collection, Smithsonian Open Access, Wellcome Collection, The Met Open Access, Rijksmuseum, Europeana, Public Domain Review, British Library Flickr. Use site-restricted searches with period and medium terms: `site:loc.gov steel mill 1900 photograph`, `lithograph locomotive 1865`, `"org chart" railroad 1855`. Prefer images with a named creator and a date.
+**找图。** 按这个顺序先搜这些地方：Library of Congress（loc.gov/pictures）、Wikimedia Commons、NYPL Digital Collections、Internet Archive、David Rumsey Map Collection、Smithsonian Open Access、Wellcome Collection、The Met Open Access、Rijksmuseum、Europeana、Public Domain Review、British Library Flickr。用限定站点加年代、媒介词的搜索：`site:loc.gov steel mill 1900 photograph`、`lithograph locomotive 1865`、`"org chart" railroad 1855`。优先选有明确作者和日期的图片。
 
-**Licensing.** US works published before 1930 are public domain; US federal government works are public domain; many museum collections offer CC0. Verify each item on its own collection page and record the license. Keep a source ledger: plate number, title, collection, URL, license, access date. If a license is unclear, choose another image. A diagram from an old encyclopedia, a patent drawing, a map, or a newspaper page is always an acceptable fallback. Never fabricate a historical photograph.
+**授权。** 1930 年以前出版的美国作品属于公有领域；美国联邦政府作品属于公有领域；许多博物馆馆藏提供 CC0。每一项都要在它自己的馆藏页面上核实，并记录授权。维护一份来源账本：图板编号、标题、馆藏、URL、授权、访问日期。授权不清晰的，换一张图。旧百科全书里的示意图、专利图、地图、报纸版面永远是可接受的备选。绝不编造历史照片。
 
-## Layout taste, if rendering the essay
+## 版面品味（如果要渲染成页面）
 
-Off-white paper (#FAF9F6), near-black ink (#1A1A1A), one accent at most (oxide red or steel blue). Serif body — Charter, Source Serif, Freight Text, or Georgia — at 18–20px, line height 1.6, measure 60–70 characters. Title in sentence case, large, no colon-stuffed SEO phrasing. Section heads plain and small. Captions 13px, gray (#6B6B6B), italic or small caps, left-aligned beneath the image, maximum two lines. Hairline rules instead of boxes. No cards, shadows, rounded corners, icons, or gradients. Plates run wider than the text column. Generous margins; the page should feel like a printed pamphlet, not a dashboard.
+米白纸色（#FAF9F6），近黑墨色（#1A1A1A），最多一个强调色（氧化红或钢蓝）。衬线正文——Charter、Source Serif、Freight Text 或 Georgia——18–20px，行高 1.6，每行 60–70 字符。标题用句式大小写，字号大，不用塞满冒号的 SEO 式措辞。章节标题朴素、小号。图注 13px，灰色（#6B6B6B），斜体或小型大写，左对齐放在图片下方，最多两行。用细线分隔，不用方框。不用卡片、阴影、圆角、图标或渐变。图板比正文栏更宽。页边距给足；页面应该像一本印刷小册子，不是一块仪表盘。
 
-## Fact and citation discipline
+## 事实与引用纪律
 
-- Every date, name, statute, building, and number goes in the ledger before it goes in the essay.
-- Distinguish analogy from evidence. "It is like steel" is an analogy; "buildings could not exceed seven floors" is evidence. Do not let the first borrow the authority of the second.
-- When quoting, verify wording and edition. Link the primary source where one exists.
-- When using your own company's numbers, state the period and the base: "up 9x this year," not "up 9x."
-- Where the metaphor breaks, say so in the essay. A conceded limit is more persuasive than an unbroken analogy.
+- 每个日期、人名、法令、建筑和数字，进文章之前先进账本。
+- 区分类比与证据。"它像钢"是类比；"建筑不能超过七层"是证据。不要让前者借用后者的权威。
+- 引用时核实措辞和版本。有一手来源就链接一手来源。
+- 用自己公司的数字时，写明周期和基数："今年涨了 9 倍"，而不是"涨了 9 倍"。
+- 比喻失效的地方，在文章里说出来。承认的局限比无懈可击的类比更有说服力。
 
-## Taste test
+## 味觉测试
 
-Ship only when every answer is yes.
+每一条都能答"是"才交稿。
 
-1. Does the first 100 words contain a claim and a dated scene?
-2. Is there exactly one governing material, and does it appear in all three scales?
-3. Does every historical case have a constraint, a release, a reorganization, and a second-order effect?
-4. Is there a paragraph that names the cost, and does it name who pays it?
-5. Is the present described as a drop-in swap rather than a transformation?
-6. Does the essay concede where the analogy fails?
-7. Is there at most one direct quotation, and is it verified?
-8. Are there zero banned words and zero bullet lists in the body?
-9. Does every image do a job no other image does, and does every caption date it?
-10. Is every plate historical or documentary, with a recorded license?
-11. Does the ending return to the opening image and stop on a short concrete line?
-12. Would a skeptical reader call this honest rather than promotional?
+1. 前 100 词里有没有一个主张和一个有年份的场景？
+2. 是否恰好只有一个主导材料，并且它在三个尺度里都出现？
+3. 每个历史案例是否都有约束、释放、重组和二阶效应？
+4. 是否有一段点名代价，并且说清谁在付？
+5. 当下是否被描述为原样替换，而不是已经完成的转变？
+6. 文章是否承认了类比失效的地方？
+7. 直接引用是否最多一处，并且经过核实？
+8. 正文里是否零禁用词、零项目符号清单？
+9. 每张图是否都承担了别的图承担不了的职责，每句图注是否都标了日期？
+10. 每块图板是否都是历史的或纪实的，并且记录了授权？
+11. 结尾是否回到开头的意象，并停在一句短而具体的话上？
+12. 一个怀疑论的读者会不会说它诚实，而不是在推销？
 
-## Output template
+## 输出模板
 
 ```markdown
 ---
-title: [plain, sentence case, no colon unless comparing]
-dek: [one sentence, 12–20 words, no question mark]
-author: [name]
+title: [平实，句式大小写，除对比外不用冒号]
+dek: [一句话，12–20 词，不用问号]
+author: [姓名]
 date: [YYYY-MM-DD]
-length: [word count]
+length: [字数]
 ---
 
-# [Title]
+# [标题]
 
-[Essay. Images placed at the beat they serve, as:]
+[正文。图片放在它服务的节拍处，格式如下：]
 
-![Plate 3 — Organizational chart for the New York and Erie Railroad, 1855.](/plates/03-org-chart.jpg)
+![图板 3 —— 纽约与伊利铁路组织架构图，1855 年。](/plates/03-org-chart.jpg)
 
-*Organizational chart for the New York and Erie Railroad, 1855. The modern corporation and the org chart evolved with the railroads.*
+*纽约与伊利铁路的组织架构图，1855 年。现代公司与组织架构图都随铁路而演化。*
 
-## Plates
+## 图板
 
-| No. | Job in argument | What it must show | Search terms | Collection | License | Caption | Alt text |
+| 编号 | 在论证中的职责 | 必须展示什么 | 搜索词 | 馆藏 | 授权 | 图注 | Alt 文本 |
 |---|---|---|---|---|---|---|---|
 
-## Source ledger
+## 来源账本
 
-| Claim | Year | Place | Source | Verified |
+| 论断 | 年份 | 地点 | 来源 | 已核实 |
 |---|---|---|---|---|
 ```
 
-Save the essay, the plate plan, and the ledger together. The plate plan is part of the deliverable, not an appendix for the writer alone: it is how the visual taste survives contact with a publishing tool.
-
+把文章、配图计划和账本一起保存。配图计划是交付物的一部分，不是只给作者自己看的附录：视觉品味能不能扛过出版工具的接触，靠的就是它。
