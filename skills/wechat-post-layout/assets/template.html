@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{TITLE}} — 公众号排版</title>
+</head>
+<body style="margin:0;background:#F3F0EA;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Songti SC','Noto Serif CJK SC','Source Han Serif SC','SimSun',serif;">
+
+<section style="max-width:860px;margin:0 auto;padding:28px 20px 60px;">
+
+  <!-- 工具栏：不会被复制 -->
+  <section style="max-width:677px;margin:0 auto 18px;padding:0 4px;">
+    <p style="margin:0 0 6px;font-size:11px;letter-spacing:2px;color:#A39A8A;">WECHAT / 粘贴版</p>
+    <h1 style="margin:0 0 8px;font-size:24px;line-height:1.4;font-weight:600;color:#1A1A1A;letter-spacing:0.5px;">{{TITLE}}</h1>
+    <p style="margin:0 0 4px;font-size:14px;line-height:1.7;color:#6B6B6B;">{{DEK}}</p>
+    <p style="margin:0 0 16px;font-size:12px;color:#A39A8A;">作者：{{AUTHOR}} · 约 {{WORDS}} 字</p>
+    <button onclick="copyArticle()" style="appearance:none;border:0;background:#1A1A1A;color:#FFF;font-size:13px;letter-spacing:1px;padding:11px 20px;cursor:pointer;border-radius:0;">复制正文</button>
+    <span id="status" style="margin-left:12px;font-size:12px;color:#B55239;"></span>
+    <p style="margin:12px 0 0;font-size:12px;line-height:1.7;color:#8A8172;">如果按钮没反应：在正文区域按 ⌘A 全选，再按 ⌘C 复制，然后到公众号编辑器按 ⌘V 粘贴。</p>
+  </section>
+
+  <!-- 正文：只复制这个 section 的 innerHTML。用 SKILL.md 里的正文块替换下面的正文占位符 -->
+  <section id="article" style="max-width:677px;margin:0 auto;background:#FFFFFF;padding:34px 26px 48px;box-sizing:border-box;border:1px solid #E5E1D8;">
+{{BODY}}
+  </section>
+
+  <!-- 页脚：不会被复制。素材表、封面建议、图片顺序、占位说明都放这里 -->
+  <section style="max-width:677px;margin:36px auto 0;padding:0 4px;">
+    <p style="margin:0 0 4px;font-size:11px;letter-spacing:2px;color:#A39A8A;">素材 / 制作说明</p>
+    <p style="margin:0 0 14px;font-size:13px;line-height:1.8;color:#6B6B6B;">这一节不参与复制。贴完之后检查每张图；外链没自动上传的，从本地素材补上。虚线占位采集到就替换，采集不到就连图注一起删掉。</p>
+    <table style="width:100%;border-collapse:collapse;font-size:12px;line-height:1.7;color:#6B6B6B;">
+{{CREDITS}}
+    </table>
+  </section>
+
+</section>
+
+<script>
+async function copyArticle() {
+  const article = document.getElementById('article');
+  const status = document.getElementById('status');
+  const html = article.innerHTML;
+  const text = article.innerText;
+  try {
+    await navigator.clipboard.write([new ClipboardItem({
+      'text/html': new Blob([html], {type: 'text/html'}),
+      'text/plain': new Blob([text], {type: 'text/plain'})
+    })]);
+    status.textContent = '已复制，去公众号编辑器粘贴';
+  } catch (e) {
+    const range = document.createRange();
+    range.selectNodeContents(article);
+    const sel = window.getSelection();
+    sel.removeAllRanges();
+    sel.addRange(range);
+    try {
+      document.execCommand('copy');
+      status.textContent = '已选中并复制；如失败请手动全选';
+    } catch (e2) {
+      status.textContent = '请手动全选正文复制';
+    }
+  }
+}
+</script>
+
+</body>
+</html>

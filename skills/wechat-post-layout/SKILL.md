@@ -1,0 +1,163 @@
+---
+name: "wechat-post-layout"
+description: "把一篇 Markdown 长文排成微信公众号可直接粘贴的 HTML：正文全内联样式、677px 版心、顶部一键复制、图片带图注与授权署名、缺图留虚线占位。当用户要把文章发公众号、需要微信排版、要一个「复制正文」的 HTML，或把 essay 底稿变成公众号成品时使用。"
+---
+
+# 公众号排版
+
+公众号编辑器不吃 CSS。它只认贴在每个标签上的 `style`。这个技能把一篇 Markdown 长文变成一张 677px 宽的粘贴版：浏览器里打开，点「复制正文」，到公众号编辑器按 ⌘V，版式跟着文字一起过去。
+
+## 产出
+
+- `wechat/<slug>.html`：单文件。Chrome 打开，顶部「复制正文」；底部素材表不参与复制。
+- `wechat/<slug>-附录.md`（可选）：图板计划、来源账本、与底稿的差异，不进正文。
+- 如果 `wechat/` 里有 `README.md`，加一行：文件、标题、底稿、图。
+
+## 一条硬规矩
+
+复制的是 `#article` 的 `innerHTML`，不是整页。工具栏、按钮、素材表都在 `#article` 外面。正文里不能有 `<style>`、`class=`、`id=`、`<script>`、`<a>`；每个标签自己带 `style`。微信会把 style 块、class 和外链一起洗掉，只留下内联样式。
+
+## 微信编辑器的六个约束
+
+1. **只认内联样式。** 不要写 `<style>`，不要用 class 或 id 选择器，不要把 CSS 放在 `<head>` 里指望它跟着复制过去。字号、行高、颜色、边距，全部写在标签的 `style` 上。
+2. **版心 677px。** 预览按 677px 排，和公众号编辑器一致。外层 860px 只是桌面留白，不进正文。
+3. **正文不放外链。** 公众号对正文外链有限制，粘过去也会被洗掉。文件页、授权、素材来源放页脚；正文只留文字、图、图注。
+4. **图片要绝对 https，或者留占位。** 相对路径粘过去是破图；外链图微信可能自动上传，也可能不。本地图和公司截图先用虚线占位，粘贴后从素材库补。
+5. **表格、代码块、flex/grid 不可靠。** 正文只放段落、标题、图片、粗体。素材表放页脚，反正不复制。
+6. **字体交给微信。** 正文别设 `font-family`。页面壳上的字体只影响预览，粘过去会被编辑器的字体覆盖。
+
+## 版式令牌
+
+| 用途 | 标签与样式 |
+|---|---|
+| 正文段 | `<p style="margin:0 0 1.4em;font-size:14px;line-height:1.5;color:#000000;letter-spacing:0.2px;text-align:justify;">` |
+| 论点句 | `<strong style="font-weight:600;">` |
+| 小节标题 | `<h2 style="margin:38px 0 18px;padding-top:22px;border-top:1px solid #E5E1D8;font-size:16px;line-height:1.5;font-weight:600;color:#000000;letter-spacing:0.5px;">` |
+| 图片 | `<img style="width:100%;display:block;margin:34px 0 8px;">` |
+| 图注 | `<p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#6B6B6B;letter-spacing:0.2px;">` |
+| 署名 | `<p style="margin:0 0 26px;font-size:11px;line-height:1.5;color:#999999;letter-spacing:0.2px;">` |
+| 缺图占位 | `<p style="margin:0 0 1.4em;padding:26px 18px;border:1px dashed #D8D2C4;text-align:center;font-size:12px;line-height:1.7;color:#A39A8A;letter-spacing:0.2px;">` |
+| 关键句/结尾 | `<p style="margin:0 0 1.6em;font-size:15px;line-height:1.6;color:#000000;letter-spacing:0.3px;font-weight:600;text-align:left;">` |
+
+页面壳（不参与复制）：纸色 `#F3F0EA`，正文白底，边框 `#E5E1D8`，强调色 `#B55239`。
+
+## 从 Markdown 到 HTML
+
+| 底稿 | 粘贴版 |
+|---|---|
+| front matter 的 `title` | 工具栏 `<h1>` + 公众号标题字段；正文不重复 |
+| `dek` | 工具栏摘要 + 公众号摘要字段 |
+| `## 小节` | 小节标题块 |
+| 段落 | 正文段块 |
+| `**一句**` | `<strong style="font-weight:600;">一句</strong>`，只包那一句 |
+| 图片 + 图注 + 授权 | 图片块 + 图注 + 署名 |
+| 缺图 | 虚线占位 + 图注；发布前替换，或连图注删掉 |
+| 短论点 / 结尾 | 关键句块，一节最多一处 |
+| 列表 | 改写成散文；公众号正文不放清单 |
+| 链接 | 从正文删掉；文件页放页脚素材表 |
+| 表格 / 代码块 | 不进正文；页脚或附录 |
+| `---` | 不用；小节标题的上边线已经分隔 |
+
+## 正文块
+
+```html
+<!-- 段落 -->
+<p style="margin:0 0 1.4em;font-size:14px;line-height:1.5;color:#000000;letter-spacing:0.2px;text-align:justify;">……</p>
+
+<!-- 论点句：只包住那一句 -->
+<strong style="font-weight:600;">……</strong>
+
+<!-- 小节标题 -->
+<h2 style="margin:38px 0 18px;padding-top:22px;border-top:1px solid #E5E1D8;font-size:16px;line-height:1.5;font-weight:600;color:#000000;letter-spacing:0.5px;">……</h2>
+
+<!-- 图片：src 用 1280px 缩略图，alt 写描述 -->
+<img src="https://…/1280px-….jpg" alt="……" style="width:100%;display:block;margin:34px 0 8px;">
+<p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#6B6B6B;letter-spacing:0.2px;">图注：谁、何时、何地，一句现在时。</p>
+<p style="margin:0 0 26px;font-size:11px;line-height:1.5;color:#999999;letter-spacing:0.2px;">图：作者 / 馆藏，授权。</p>
+
+<!-- 缺图占位：采集不到就连图注一起删掉 -->
+<p style="margin:0 0 1.4em;padding:26px 18px;border:1px dashed #D8D2C4;text-align:center;font-size:12px;line-height:1.7;color:#A39A8A;letter-spacing:0.2px;">［此处待插入：图片说明］</p>
+
+<!-- 关键句 / 结尾：短，独立成段 -->
+<p style="margin:0 0 1.6em;font-size:15px;line-height:1.6;color:#000000;letter-spacing:0.3px;font-weight:600;text-align:left;">……</p>
+```
+
+## 工作流
+
+0. 收输入：底稿、图板计划、授权账本、标题、摘要、作者、slug。
+1. 切正文：去掉 front matter、标题、图板表、来源账本；公众号正文只留 essay。
+2. 建工具栏：标题、摘要、作者、字数、复制按钮。标题和摘要同时记下来，粘贴后填进公众号字段。
+3. 排正文：按块映射；论点句加粗；图放在它服务的那一段后面；图注 12px，署名 11px；缺图用虚线占位。
+4. 建页脚：素材表（编号、图注、文件页、作者、授权）、封面建议、图片顺序、占位说明。页脚不参与复制。
+5. 装脚本：复制 `#article` 的 `innerHTML`，`text/html` + `text/plain`，失败时自动全选。
+6. Chrome 验证：打开、点复制、粘到空白 contenteditable 或公众号编辑器；确认工具栏和页脚没进去，样式还在，图没破。
+7. 手机预览：行距、段距、图片宽度；封面按 2.35:1 和 1:1 各看一次。
+
+## 模板与复制脚本
+
+复制 `assets/template.html`，替换 `{{TITLE}}`、`{{DEK}}`、`{{AUTHOR}}`、`{{WORDS}}`、`{{BODY}}`、`{{CREDITS}}`。脚本已经装好：
+
+```js
+async function copyArticle() {
+  const article = document.getElementById('article');
+  const status = document.getElementById('status');
+  const html = article.innerHTML;
+  const text = article.innerText;
+  try {
+    await navigator.clipboard.write([new ClipboardItem({
+      'text/html': new Blob([html], {type: 'text/html'}),
+      'text/plain': new Blob([text], {type: 'text/plain'})
+    })]);
+    status.textContent = '已复制，去公众号编辑器粘贴';
+  } catch (e) {
+    const range = document.createRange();
+    range.selectNodeContents(article);
+    const sel = window.getSelection();
+    sel.removeAllRanges();
+    sel.addRange(range);
+    try {
+      document.execCommand('copy');
+      status.textContent = '已选中并复制；如失败请手动全选';
+    } catch (e2) {
+      status.textContent = '请手动全选正文复制';
+    }
+  }
+}
+```
+
+`navigator.clipboard` 在 `file://` 下可能不可用；脚本的 try/catch 会退回到全选 + `document.execCommand('copy')`。再不行，按页面提示在正文区域 ⌘A、⌘C。
+
+## 图片
+
+- 档案图用 Wikimedia 的 1280px 缩略图（`/thumb/…/1280px-….jpg`），不要用原图（太大）或文件页（不是图片）。
+- 公司截图、本地图：正文里放虚线占位；粘贴后从素材库上传，再把占位换成图片。采集不到就连图注一起删，别留方块。
+- 图注 12px，署名 11px；CC BY / CC BY-SA 的署名不能删。CC BY-SA 还要求改编同协议共享。
+- 封面单独选：主体在画面中间偏下，2.35:1 和 1:1 两种裁法都留得住。
+- 本地图放 `plates-<slug>/`，编号与正文一致；正文里用外链或占位，不用相对路径。
+
+## 发布前检查
+
+1. Chrome 打开，版心 677px，图片正常或占位可见。
+2. 点「复制正文」，状态变成「已复制」；粘到空白 contenteditable，工具栏和素材表不在。
+3. 正文里没有 `<style>`、`class=`、`id=`、`<script>`、`<a>`。
+4. 每段 14px/1.5；小节标题 16px，带 1px 上边线；图注 12px；署名 11px；关键句 15px/600。
+5. 每张图都有图注和署名；外链是 https；本地图是占位。
+6. 正文没有重复标题；标题、摘要、作者填在公众号字段里。
+7. 正文没有表格、代码块、清单；素材表只在页脚。
+8. 占位要么换成真图，要么连图注一起删掉。
+9. 封面的 2.35:1 和 1:1 都看过。
+10. 手机预览：行距不挤，段距不散，图不溢出。
+
+## 常见错误
+
+- 复制整页（`document.body.innerHTML`），工具栏和素材表一起进了公众号。
+- 用 `<style>` 或 class，粘过去全变成默认样式。
+- 图片用相对路径，粘过去全是破图。
+- 正文留 `<a>`，微信把链接洗掉，句子断在半截。
+- 把 `<h1>` 也粘进正文，标题出现两次。
+- 把图板计划、来源账本粘进正文，内部备注泄露。
+- 给段落设 `font-family`，和微信默认字体打架。
+
+## 与 material-history-essay 的接口
+
+上游的 front matter 直接进工具栏：`title`、`dek`、`author`、`length`。正文按上面的块映射；图板表的文件页、图注、授权进图片块和页脚；来源账本留在 `-附录.md`，不进公众号。图板的 `alt` 文本进 `<img alt="">`。
