@@ -76,7 +76,7 @@ writing-pkm 里的 PKM，指 Personal Knowledge Mastery——个人知识的掌�
 |---|---|---|
 | [material-history-essay](./skills/material-history-essay) | 用 Ivan Zhao 的语态写材料史技术长文 | 长文 + 图板计划 + 来源账本 |
 | [wechat-post-layout](./skills/wechat-post-layout) | 把长文排成公众号可直接粘贴的 HTML | 677px 单文件 HTML |
-| [ewen-prose](./skills/ewen-prose) | 凝炼散文：短句立骨、长句铺开、半文言点染（野夫 / 毛泽东 / 苏轼） | 散文 + 事实卡 + 删改记录 |
+| [ewen-prose](./skills/ewen-prose) | 凝炼散文：短句立骨、长句铺开、半文言点染，每节一句主旨、三句提要（野夫 / 毛泽东 / 苏轼） | 散文 + 事实卡 + 删改记录 |
 
 ## 一次进行中的尝试
 

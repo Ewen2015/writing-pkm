@@ -32,7 +32,7 @@ description: "把一篇 Markdown 长文排成微信公众号可直接粘贴的 H
 |---|---|
 | 正文段 | `<p style="margin:0 0 1.4em;font-size:14px;line-height:1.5;color:#000000;letter-spacing:0.2px;text-align:justify;">` |
 | 论点句 | `<strong style="font-weight:600;">` |
-| 小节标题 | `<h2 style="margin:38px 0 18px;padding-top:22px;border-top:1px solid #E5E1D8;font-size:16px;line-height:1.5;font-weight:600;color:#000000;letter-spacing:0.5px;">` |
+| 小节标题 | `<h2 style="margin:38px 0 14px;padding-bottom:10px;border-bottom:1px solid #000000;font-size:16px;line-height:1.5;font-weight:600;color:#000000;letter-spacing:0.5px;">` |
 | 图片 | `<img style="width:100%;display:block;margin:34px 0 8px;">` |
 | 图注 | `<p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#6B6B6B;letter-spacing:0.2px;">` |
 | 署名 | `<p style="margin:0 0 26px;font-size:11px;line-height:1.5;color:#999999;letter-spacing:0.2px;">` |
@@ -47,7 +47,7 @@ description: "把一篇 Markdown 长文排成微信公众号可直接粘贴的 H
 |---|---|
 | front matter 的 `title` | 工具栏 `<h1>` + 公众号标题字段；正文不重复 |
 | `dek` | 工具栏摘要 + 公众号摘要字段 |
-| `## 小节` | 小节标题块 |
+| `## 一句主旨句` | 小节标题块；黑色分割线在标题下 |
 | 段落 | 正文段块 |
 | `**一句**` | `<strong style="font-weight:600;">一句</strong>`，只包那一句 |
 | 图片 + 图注 + 授权 | 图片块 + 图注 + 署名 |
@@ -56,7 +56,7 @@ description: "把一篇 Markdown 长文排成微信公众号可直接粘贴的 H
 | 列表 | 改写成散文；公众号正文不放清单 |
 | 链接 | 从正文删掉；文件页放页脚素材表 |
 | 表格 / 代码块 | 不进正文；页脚或附录 |
-| `---` | 不用；小节标题的上边线已经分隔 |
+| `---`（小节标题下） | 不单独输出；由小节标题的 `border-bottom` 黑线承担 |
 
 ## 正文块
 
@@ -67,8 +67,10 @@ description: "把一篇 Markdown 长文排成微信公众号可直接粘贴的 H
 <!-- 论点句：只包住那一句 -->
 <strong style="font-weight:600;">……</strong>
 
-<!-- 小节标题 -->
-<h2 style="margin:38px 0 18px;padding-top:22px;border-top:1px solid #E5E1D8;font-size:16px;line-height:1.5;font-weight:600;color:#000000;letter-spacing:0.5px;">……</h2>
+<!-- 小节标题：一句主旨句；黑色分割线在标题下 -->
+<h2 style="margin:38px 0 14px;padding-bottom:10px;border-bottom:1px solid #000000;font-size:16px;line-height:1.5;font-weight:600;color:#000000;letter-spacing:0.5px;">……</h2>
+<!-- 提要：2–3 句，加粗 -->
+<p style="margin:0 0 1.4em;font-size:14px;line-height:1.5;color:#000000;letter-spacing:0.2px;text-align:justify;font-weight:600;">……</p>
 
 <!-- 图片：src 用 1280px 缩略图，alt 写描述 -->
 <img src="https://…/1280px-….jpg" alt="……" style="width:100%;display:block;margin:34px 0 8px;">
@@ -87,7 +89,7 @@ description: "把一篇 Markdown 长文排成微信公众号可直接粘贴的 H
 0. 收输入：底稿、图板计划、授权账本、标题、摘要、作者、slug。
 1. 切正文：去掉 front matter、标题、图板表、来源账本；公众号正文只留 essay。
 2. 建工具栏：标题、摘要、作者、字数、复制按钮。标题和摘要同时记下来，粘贴后填进公众号字段。
-3. 排正文：按块映射；论点句加粗；图放在它服务的那一段后面；图注 12px，署名 11px；缺图用虚线占位。
+3. 排正文：按块映射；小节主旨句进 h2，标题下黑线由 h2 承担，2–3 句提要加粗；论点句加粗；图放在它服务的那一段后面；图注 12px，署名 11px；缺图用虚线占位。
 4. 建页脚：素材表（编号、图注、文件页、作者、授权）、封面建议、图片顺序、占位说明。页脚不参与复制。
 5. 装脚本：复制 `#article` 的 `innerHTML`，`text/html` + `text/plain`，失败时自动全选。
 6. Chrome 验证：打开、点复制、粘到空白 contenteditable 或公众号编辑器；确认工具栏和页脚没进去，样式还在，图没破。
@@ -140,7 +142,7 @@ async function copyArticle() {
 1. Chrome 打开，版心 677px，图片正常或占位可见。
 2. 点「复制正文」，状态变成「已复制」；粘到空白 contenteditable，工具栏和素材表不在。
 3. 正文里没有 `<style>`、`class=`、`id=`、`<script>`、`<a>`。
-4. 每段 14px/1.5；小节标题 16px，带 1px 上边线；图注 12px；署名 11px；关键句 15px/600。
+4. 每段 14px/1.5；小节标题 16px，标题下有 1px 黑色分割线；提要加粗；图注 12px；署名 11px；关键句 15px/600。
 5. 每张图都有图注和署名；外链是 https；本地图是占位。
 6. 正文没有重复标题；标题、摘要、作者填在公众号字段里。
 7. 正文没有表格、代码块、清单；素材表只在页脚。
@@ -158,6 +160,8 @@ async function copyArticle() {
 - 把图板计划、来源账本粘进正文，内部备注泄露。
 - 给段落设 `font-family`，和微信默认字体打架。
 
-## 与 material-history-essay 的接口
+## 与 material-history-essay / ewen-prose 的接口
 
 上游的 front matter 直接进工具栏：`title`、`dek`、`author`、`length`。正文按上面的块映射；图板表的文件页、图注、授权进图片块和页脚；来源账本留在 `-附录.md`，不进公众号。图板的 `alt` 文本进 `<img alt="">`。
+
+`ewen-prose` 的小节标题是主旨句，进 h2；标题下的黑线由 h2 的 `border-bottom` 承担；2–3 句提要作为紧跟 h2 的加粗段，`---` 不单独输出。
