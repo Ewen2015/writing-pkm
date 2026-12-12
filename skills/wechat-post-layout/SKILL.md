@@ -33,9 +33,9 @@ description: "把一篇 Markdown 长文排成微信公众号可直接粘贴的 H
 | 正文段 | `<p style="margin:0 0 1.4em;font-size:14px;line-height:1.5;color:#000000;letter-spacing:0.2px;text-align:justify;">` |
 | 论点句 | `<strong style="font-weight:600;">` |
 | 小节标题 | `<h2 style="margin:38px 0 14px;padding-bottom:10px;border-bottom:1px solid #000000;font-size:16px;line-height:1.5;font-weight:600;color:#000000;letter-spacing:0.5px;">` |
-| 图片 | `<img style="width:100%;display:block;margin:34px 0 8px;">` |
-| 图注 | `<p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#6B6B6B;letter-spacing:0.2px;">` |
-| 署名 | `<p style="margin:0 0 26px;font-size:11px;line-height:1.5;color:#999999;letter-spacing:0.2px;">` |
+| 图片 | `<img style="width:100%;display:block;margin:0 0 6px;">` |
+| 图注 | `<p style="margin:0 0 4px;font-size:12px;line-height:1.5;color:#6B6B6B;letter-spacing:0.2px;">` |
+| 署名 | `<p style="margin:0 0 12px;font-size:11px;line-height:1.5;color:#999999;letter-spacing:0.2px;">` |
 | 缺图占位 | `<p style="margin:0 0 1.4em;padding:26px 18px;border:1px dashed #D8D2C4;text-align:center;font-size:12px;line-height:1.7;color:#A39A8A;letter-spacing:0.2px;">` |
 | 关键句/结尾 | `<p style="margin:0 0 1.6em;font-size:15px;line-height:1.6;color:#000000;letter-spacing:0.3px;font-weight:600;text-align:left;">` |
 
@@ -73,9 +73,9 @@ description: "把一篇 Markdown 长文排成微信公众号可直接粘贴的 H
 <p style="margin:0 0 1.4em;font-size:14px;line-height:1.5;color:#000000;letter-spacing:0.2px;text-align:justify;font-weight:600;">……</p>
 
 <!-- 图片：src 用 1280px 缩略图，alt 写描述 -->
-<img src="https://…/1280px-….jpg" alt="……" style="width:100%;display:block;margin:34px 0 8px;">
-<p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#6B6B6B;letter-spacing:0.2px;">图注：谁、何时、何地，一句现在时。</p>
-<p style="margin:0 0 26px;font-size:11px;line-height:1.5;color:#999999;letter-spacing:0.2px;">图：作者 / 馆藏，授权。</p>
+<img src="https://…/1280px-….jpg" alt="……" style="width:100%;display:block;margin:0 0 6px;">
+<p style="margin:0 0 4px;font-size:12px;line-height:1.5;color:#6B6B6B;letter-spacing:0.2px;">图注：谁、何时、何地，一句现在时。</p>
+<p style="margin:0 0 12px;font-size:11px;line-height:1.5;color:#999999;letter-spacing:0.2px;">图：作者 / 馆藏，授权。</p>
 
 <!-- 缺图占位：采集不到就连图注一起删掉 -->
 <p style="margin:0 0 1.4em;padding:26px 18px;border:1px dashed #D8D2C4;text-align:center;font-size:12px;line-height:1.7;color:#A39A8A;letter-spacing:0.2px;">［此处待插入：图片说明］</p>
@@ -89,7 +89,7 @@ description: "把一篇 Markdown 长文排成微信公众号可直接粘贴的 H
 0. 收输入：底稿、图板计划、授权账本、标题、摘要、作者、slug。
 1. 切正文：去掉 front matter、标题、图板表、来源账本；公众号正文只留 essay。
 2. 建工具栏：标题、摘要、作者、字数、复制按钮。标题和摘要同时记下来，粘贴后填进公众号字段。
-3. 排正文：按块映射；小节标题本身就是主旨句，进 h2，标题下黑线由 h2 承担，不再另起提要；论点句加粗；图放在它服务的那一段后面；图注 12px，署名 11px；缺图用虚线占位。
+3. 排正文：按块映射；小节标题本身就是主旨句，进 h2，标题下黑线由 h2 承担，不再另起提要；论点句加粗；图放在它服务的那一段后面，图与正文贴紧；图注 12px，署名 11px；缺图用虚线占位。
 4. 建页脚：素材表（编号、图注、文件页、作者、授权）、封面建议、图片顺序、占位说明。页脚不参与复制。
 5. 装脚本：复制 `#article` 的 `innerHTML`，`text/html` + `text/plain`，失败时自动全选。
 6. Chrome 验证：打开、点复制、粘到空白 contenteditable 或公众号编辑器；确认工具栏和页脚没进去，样式还在，图没破。
@@ -134,7 +134,7 @@ async function copyArticle() {
 - 档案图用 Wikimedia 的 1280px 缩略图（`/thumb/…/1280px-….jpg`），不要用原图（太大）或文件页（不是图片）。
 - 公司截图、本地图：正文里放虚线占位；粘贴后从素材库上传，再把占位换成图片。采集不到就连图注一起删，别留方块。
 - 图注 12px，署名 11px；CC BY / CC BY-SA 的署名不能删。CC BY-SA 还要求改编同协议共享。
-- 署名小字后加一个空段落（`<p style="font-size:0;line-height:20px;margin:0;">&nbsp;</p>`），再起正文；复制到公众号后，reference 才不会和后面的字粘在一起。
+- 图要紧贴正文：图前不留空段，图的上边距为 0；图注紧接图（下边距 4px），署名下边距 12px，图后直接起正文。不要用空段落制造间距；如果公众号里署名和下文粘在一起，用署名段的下边距隔开。
 - 封面单独选：主体在画面中间偏下，2.35:1 和 1:1 两种裁法都留得住。
 - 本地图放 `plates-<slug>/`，编号与正文一致；正文里用外链或占位，不用相对路径。
 
@@ -144,7 +144,7 @@ async function copyArticle() {
 2. 点「复制正文」，状态变成「已复制」；粘到空白 contenteditable，工具栏和素材表不在。
 3. 正文里没有 `<style>`、`class=`、`id=`、`<script>`、`<a>`。
 4. 每段 14px/1.5；小节标题 16px，标题下有 1px 黑色分割线；标题下不再另起提要；图注 12px；署名 11px；关键句 15px/600。
-5. 每张图都有图注和署名；外链是 https；本地图是占位。
+5. 每张图都有图注和署名；外链是 https；本地图是占位；图前没有空段，图注紧接图。
 6. 正文没有重复标题；标题、摘要、作者填在公众号字段里。
 7. 正文没有表格、代码块、清单；素材表只在页脚。
 8. 占位要么换成真图，要么连图注一起删掉。
@@ -160,6 +160,7 @@ async function copyArticle() {
 - 把 `<h1>` 也粘进正文，标题出现两次。
 - 把图板计划、来源账本粘进正文，内部备注泄露。
 - 给段落设 `font-family`，和微信默认字体打架。
+- 图前插空段，或署名后留一大片空白，把图和正文隔开。
 
 ## 与 material-history-essay / ewen-prose 的接口
 
