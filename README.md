@@ -77,6 +77,7 @@ writing-pkm 里的 PKM，指 Personal Knowledge Mastery——个人知识的掌�
 | [material-history-essay](./skills/material-history-essay) | 用 Ivan Zhao 的语态写材料史技术长文 | 长文 + 图板计划 + 来源账本 |
 | [wechat-post-layout](./skills/wechat-post-layout) | 把长文排成公众号可直接粘贴的 HTML | 677px 单文件 HTML |
 | [ewen-prose](./skills/ewen-prose) | 凝炼散文：短句立骨、长句铺开、半文言点染；大标题三个词，每节标题写成有观点的句子并连成主旨链（野夫 / 毛泽东 / 苏轼） | 散文 + 事实卡 + 删改记录 |
+| [ewen-essay](./skills/ewen-essay) | EwenNotes 声口的都市短随笔：阿拉伯数字分节，以他/她写自己与身边的人，长句松弛、段短，结尾收在画面、原话、日期或引文上 | 随笔 + 可选事实卡/图片账本 |
 | [solar-term-essay](./skills/solar-term-essay) | 节气散文：取离今天最近的节气，用一首唐诗开篇，访谈式发问引出近日困惑，与诗人的处境做一次跨时空对话，再借一位外国艺术家补上化解，两千字以内 | 短文 + 事实卡 + 图片账本 |
 
 ## 一次进行中的尝试
