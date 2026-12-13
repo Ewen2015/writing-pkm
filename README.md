@@ -64,7 +64,7 @@ writing-pkm 里的 PKM，指 Personal Knowledge Mastery——个人知识的掌�
 
 它不是一个 AI 写作工具，不是提示词库，也不是内容工厂。它保存的是从写作里沉淀下来的方法：每一种写法被写成可执行的 skill——带着判断标准、工作流、交付物模板和验收清单，让"什么算想清楚了"变成可以当场回答的问题。
 
-方法被写成检查项，而不是留在散文里等记性。比如仓库里的第一个 skill，[material-history-essay](./skills/material-history-essay)：用 Ivan Zhao 的语态写创业者式的技术长文——一个历史材料穿过个体、组织、经济三个尺度，档案图当证据板，每个历史论断都要落到年份和来源，最后必须承认类比在哪里失效。
+方法被写成检查项，而不是留在散文里等记性。比如仓库里的第一个 skill，[material-history-essay](./skills/material-history-essay)：用 Ivan Zhao 的语态写创业者式的技术长文——一个历史材料穿过个体、组织、经济三个尺度，档案图当证据板，每个历史论断都要落到年份和来源，最后必须承认类比在哪里失效。它的验收也写成了检查项：小标题必须是判断句，交付前只读标题走一遍论证；正文里出现的每个年份都要能在来源账本里找到，对不上就判失败。
 
 这些标准不是写给 AI 的约束，而是人和 AI 共同遵守的纪律：AI 负责把材料铺开、把问题问狠，人负责判断哪一条成立、哪一句是自己的话。
 
@@ -74,7 +74,7 @@ writing-pkm 里的 PKM，指 Personal Knowledge Mastery——个人知识的掌�
 
 | Skill | 写什么 | 交付 |
 |---|---|---|
-| [material-history-essay](./skills/material-history-essay) | 用 Ivan Zhao 的语态写材料史技术长文 | 长文 + 图板计划 + 来源账本 |
+| [material-history-essay](./skills/material-history-essay) | 用 Ivan Zhao 的语态写材料史技术长文：判断式小标题、可审计账本、机械检查脚本 | 长文 + 图板计划 + 来源账本 |
 | [wechat-post-layout](./skills/wechat-post-layout) | 把长文排成公众号可直接粘贴的 HTML，图片紧贴正文 | 677px 单文件 HTML |
 | [ewen-prose](./skills/ewen-prose) | 凝炼散文：短句立骨、长句铺开、半文言点染；大标题三个词，每节标题写成有观点的句子并连成主旨链（野夫 / 毛泽东 / 苏轼） | 散文 + 事实卡 + 删改记录 |
 | [ewen-essay](./skills/ewen-essay) | EwenNotes 文字手法的都市短随笔：阿拉伯数字分节，以他/她写自己与身边的人，可全篇第三人称自述、不出现我；长句松弛、段短，结尾收在画面、原话、日期或引文上；只学文字运用，不学存在主义态度 | 随笔 + 可选事实卡/图片账本 |
