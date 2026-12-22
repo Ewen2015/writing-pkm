@@ -38,6 +38,7 @@ description: "把一篇 Markdown 长文排成微信公众号可直接粘贴的 H
 | 署名 | `<p style="margin:0 0 12px;font-size:11px;line-height:1.5;color:#999999;letter-spacing:0.2px;">` |
 | 缺图占位 | `<p style="margin:0 0 1.4em;padding:26px 18px;border:1px dashed #D8D2C4;text-align:center;font-size:12px;line-height:1.7;color:#A39A8A;letter-spacing:0.2px;">` |
 | 关键句/结尾 | `<p style="margin:0 0 1.6em;font-size:15px;line-height:1.6;color:#000000;letter-spacing:0.3px;font-weight:600;text-align:left;">` |
+| 引文段（独立成段） | `<p style="margin:0 0 1.4em;padding:8px 0 8px 14px;border-left:3px solid #C9C2B2;font-size:14px;line-height:1.6;color:#000000;letter-spacing:0.2px;text-align:justify;">` |
 
 页面壳（不参与复制）：纸色 `#F3F0EA`，正文白底，边框 `#E5E1D8`，强调色 `#B55239`。
 
@@ -53,6 +54,8 @@ description: "把一篇 Markdown 长文排成微信公众号可直接粘贴的 H
 | 图片 + 图注 + 授权 | 图片块 + 图注 + 署名 |
 | 缺图 | 虚线占位 + 图注；发布前替换，或连图注删掉 |
 | 短论点 / 结尾 | 关键句块，一节最多一处 |
+| `> 诗句` + `> ——作者《诗题》` | 居中诗句块 + 居中署名（11px #999999），题诗不编号 |
+| `> 引文`（没有「——」署名行的引用块） | 引文独立段：左侧 3px 竖线 #C9C2B2，14px/1.6，不塞进叙述段 |
 | 列表 | 改写成散文；公众号正文不放清单 |
 | 链接 | 从正文删掉；文件页放页脚素材表 |
 | 表格 / 代码块 | 不进正文；页脚或附录 |
@@ -79,6 +82,9 @@ description: "把一篇 Markdown 长文排成微信公众号可直接粘贴的 H
 
 <!-- 缺图占位：采集不到就连图注一起删掉 -->
 <p style="margin:0 0 1.4em;padding:26px 18px;border:1px dashed #D8D2C4;text-align:center;font-size:12px;line-height:1.7;color:#A39A8A;letter-spacing:0.2px;">［此处待插入：图片说明］</p>
+
+<!-- 引文：独立成段，左侧 3px 竖线；中译在前、外文原文括注在后 -->
+<p style="margin:0 0 1.4em;padding:8px 0 8px 14px;border-left:3px solid #C9C2B2;font-size:14px;line-height:1.6;color:#000000;letter-spacing:0.2px;text-align:justify;">「……」（"……."）</p>
 
 <!-- 关键句 / 结尾：短，独立成段 -->
 <p style="margin:0 0 1.6em;font-size:15px;line-height:1.6;color:#000000;letter-spacing:0.3px;font-weight:600;text-align:left;">……</p>
@@ -135,6 +141,9 @@ async function copyArticle() {
 - 公司截图、本地图：正文里放虚线占位；粘贴后从素材库上传，再把占位换成图片。采集不到就连图注一起删，别留方块。本地档案图要让「复制正文」连图一起带走时，用 base64 内嵌压缩预览图（见下）。
 - 用户提供的截图：默认原样使用，不裁剪、不修图；预览可先 base64 内嵌，粘贴后若图空，用原图从素材库补传。署名写「用户提供」，不要把截图裁成局部再冒充完整界面。
 - 图注 12px，署名 11px；CC BY / CC BY-SA 的署名不能删。CC BY-SA 还要求改编同协议共享。
+- **按原图放，不调色。** 底稿给什么图就内嵌什么图，不擅自调亮、调色（2026-12-20 老板：「图片调整得太凉了，按原图放」）。长边超过 2000px 才缩，原图不足 2000px（如 1595×1600 的书封）不放大，账本记明尺寸。
+- **书封、商品图等版权图作评论配图。** 图注写书名、作者/绘者、年代；署名写「图：…… © 作者 / 出版方」；页脚素材表写版权归属与「按评论配图引用并署名，不作商业授权」，不写公有领域。来源链接（含 Amazon 联盟链接如 `exec/obidos/ASIN/…` 或 `dp/<ASIN>`）不进正文，记在页脚该图行与底稿图片账本。
+- **换图、换位要整套同步。** 老板换图或把两张图对调时，图号按正文出现顺序重排：正文 `alt` 与图注、图下署名（CREDITS）、页脚素材表各行、封面建议，以及底稿图注、事实卡「作品 / 年代 / 馆藏」「图片与许可」和图片账本一起改；不再用的旧图从 `wechat/plates/` 删掉。页脚导语里的「N 张图」数字随图数改。
 - 图要紧贴正文：图前不留空段，图的上边距为 0；图注紧接图（下边距 4px），署名下边距 12px。**老板 2026-12-17 明确要求图注后另起一行：在图注（及署名，如有）后加一个 20px 空的段落`<p style="font-size:0;line-height:20px;margin:0;">&nbsp;</p>`，再起正文；没有署名的图（如用户提供的文章配图）也在图注后加。** 其它位置不要用空段落制造间距。
 - 封面单独选：主体在画面中间偏下，2.35:1 和 1:1 两种裁法都留得住。
 - 本地图放 `plates-<slug>/`，编号与正文一致；正文 `<img src>` 用公开 https 外链、base64 内嵌或占位，不用相对路径或 `file://`（粘到公众号全是破图）。有公开 https 原图（Wikimedia Commons、期刊/出版社页面等）时优先用外链，粘进公众号编辑器后通常会自动上传；没有外链、或要让离线预览也带图时，把图压到长边 1600–2000px、JPEG 质量 72–80，写成 `<img src="data:image/jpeg;base64,…">`。无论哪种，页脚都写明失败时从 `wechat/plates/` 上传原图替换。
@@ -152,6 +161,9 @@ async function copyArticle() {
 9. 封面的 2.35:1 和 1:1 都看过。
 10. 手机预览：行距不挤，段距不散，图不溢出。
 11. 用户提供的截图是否按原样使用，没有擅自裁剪；若用 base64 预览，素材库是否备好原图？
+12. 独立引文是否为左侧 3px 竖线（#C9C2B2）的引文段、不塞在叙述段里；题诗是否居中并带「——作者《诗题》」署名。
+13. 每张图的图注、署名（版权图写 © 归属）、页脚素材表行、页脚导语图数与正文顺序一致；换过位、换过图的已核对 `<img alt>` 顺序与 base64 尺寸。
+14. 老板给的参考链接（含联盟链接）是否只出现在页脚素材表与图片账本，正文没有 `<a>`。
 
 ## 改稿后同步与校验（2026-12-19 会话反馈）
 
@@ -175,6 +187,9 @@ async function copyArticle() {
 - 给段落设 `font-family`，和微信默认字体打架。
 - 图前插空段，或图注/署名后忘了留 20px 空段导致正文粘在图注上；也不要用一大片空白隔开图与正文。
 - 擅自裁剪用户提供的截图，或把 base64 预览当成已经上传的成品。
+- 擅自调亮调色，老板嫌「太凉」；默认按原图放。
+- 把图书封面当公有领域署名；或把老板的 Amazon 联盟链接塞进正文（粘进公众号会被洗掉）。
+- 只换图不换号：图 3、图 4 对调后，图注、署名、页脚素材表、封面建议、底稿账本仍按旧顺序。
 
 ## 与 material-history-essay / ewen-prose 的接口
 
